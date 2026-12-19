@@ -3,7 +3,7 @@
     "proyecto": "Medellín, Bienestar Basado en Datos",
     "descripcion": "Knowledge base del asistente de inteligencia territorial. Todas las cifras provienen del pipeline reproducible; el asistente no inventa datos.",
     "territorios_oficiales": 21,
-    "generado_utc": "2026-12-18 15:02"
+    "generado_utc": "2026-12-19 14:12"
   },
   "indicadores": {
     "hallazgo_mortalidad": {
@@ -1029,7 +1029,7 @@
         "2023": 12,
         "2024": 12,
         "2025": 11,
-        "2026": 10
+        "2026": 11
       },
       "criterio": "Media anual por estación con >= 9 meses válidos (cada mes con >= 75% de horas válidas). Año completo: >= 9 meses publicados."
     },
