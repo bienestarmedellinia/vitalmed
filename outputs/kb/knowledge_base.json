@@ -3,7 +3,7 @@
     "proyecto": "Medellín, Bienestar Basado en Datos",
     "descripcion": "Knowledge base del asistente de inteligencia territorial. Todas las cifras provienen del pipeline reproducible; el asistente no inventa datos.",
     "territorios_oficiales": 21,
-    "generado_utc": "2026-12-31 16:27"
+    "generado_utc": "2027-01-01 15:41"
   },
   "indicadores": {
     "hallazgo_mortalidad": {
@@ -588,234 +588,244 @@
     },
     "pm25_siata": {
       "unidad": "µg/m³ (media anual)",
-      "anio": 2025,
+      "anio": 2026,
       "nivel": "estación de monitoreo (NO comuna)",
       "advertencia": "SIATA mide por estación, no por comuna. No se atribuye PM2.5 a comunas sin un mapeo espacial validado.",
       "ranking": [
         {
           "estacion": "CEN-TRAF",
-          "media_pm25": 24.14,
-          "meses_validos": 11
-        },
-        {
-          "estacion": "MED-ALTA",
-          "media_pm25": 19.58,
-          "meses_validos": 11
-        },
-        {
-          "estacion": "ITA-CJUS",
-          "media_pm25": 18.66,
-          "meses_validos": 11
-        },
-        {
-          "estacion": "MED-BEME",
-          "media_pm25": 18.54,
-          "meses_validos": 11
-        },
-        {
-          "estacion": "EST-TABL",
-          "media_pm25": 18.4,
-          "meses_validos": 10
-        },
-        {
-          "estacion": "MED-PROV",
-          "media_pm25": 17.07,
+          "media_pm25": 24.98,
           "meses_validos": 11
         },
         {
           "estacion": "MED-FISC",
-          "media_pm25": 16.97,
+          "media_pm25": 21.01,
+          "meses_validos": 11
+        },
+        {
+          "estacion": "EST-TABL",
+          "media_pm25": 20.03,
+          "meses_validos": 11
+        },
+        {
+          "estacion": "ITA-CJUS",
+          "media_pm25": 19.57,
+          "meses_validos": 11
+        },
+        {
+          "estacion": "MED-ALTA",
+          "media_pm25": 19.02,
           "meses_validos": 10
         },
         {
+          "estacion": "MED-BEME",
+          "media_pm25": 18.89,
+          "meses_validos": 11
+        },
+        {
           "estacion": "ITA-CONC",
-          "media_pm25": 16.75,
+          "media_pm25": 17.37,
           "meses_validos": 11
         },
         {
           "estacion": "MED-ARAN",
-          "media_pm25": 16.56,
-          "meses_validos": 11
-        },
-        {
-          "estacion": "MED-PBLQ",
-          "media_pm25": 15.61,
-          "meses_validos": 11
-        },
-        {
-          "estacion": "MED-SCRI",
-          "media_pm25": 14.72,
+          "media_pm25": 16.64,
           "meses_validos": 11
         },
         {
           "estacion": "CAL-JOAR",
-          "media_pm25": 14.67,
+          "media_pm25": 16.23,
           "meses_validos": 11
         },
         {
-          "estacion": "MED-VILL",
-          "media_pm25": 14.25,
-          "meses_validos": 11
-        },
-        {
-          "estacion": "MED-TESO",
-          "media_pm25": 13.97,
+          "estacion": "MED-PROV",
+          "media_pm25": 15.11,
           "meses_validos": 11
         },
         {
           "estacion": "EST-HOSP",
-          "media_pm25": 13.96,
+          "media_pm25": 14.56,
+          "meses_validos": 11
+        },
+        {
+          "estacion": "MED-SCRI",
+          "media_pm25": 14.56,
+          "meses_validos": 11
+        },
+        {
+          "estacion": "MED-PBLQ",
+          "media_pm25": 14.52,
+          "meses_validos": 11
+        },
+        {
+          "estacion": "MED-TESO",
+          "media_pm25": 14.48,
+          "meses_validos": 11
+        },
+        {
+          "estacion": "MED-VILL",
+          "media_pm25": 14.47,
           "meses_validos": 11
         },
         {
           "estacion": "SAB-RAME",
-          "media_pm25": 13.89,
+          "media_pm25": 14.17,
           "meses_validos": 11
         },
         {
           "estacion": "ENV-HOSP",
-          "media_pm25": 13.71,
-          "meses_validos": 11
-        },
-        {
-          "estacion": "GIR-EPM",
-          "media_pm25": 13.15,
+          "media_pm25": 13.4,
           "meses_validos": 11
         },
         {
           "estacion": "BEL-FEVE",
-          "media_pm25": 12.59,
+          "media_pm25": 12.78,
           "meses_validos": 11
         },
         {
-          "estacion": "BAR-TORR",
-          "media_pm25": 11.68,
+          "estacion": "GIR-EPM",
+          "media_pm25": 12.25,
           "meses_validos": 11
         },
         {
           "estacion": "COP-CVID",
-          "media_pm25": 11.55,
+          "media_pm25": 11.92,
           "meses_validos": 11
         },
         {
+          "estacion": "BAR-TORR",
+          "media_pm25": 11.62,
+          "meses_validos": 10
+        },
+        {
           "estacion": "MED-CES",
-          "media_pm25": 10.79,
+          "media_pm25": 10.98,
           "meses_validos": 11
         },
         {
           "estacion": "MED-SELE",
-          "media_pm25": 7.91,
-          "meses_validos": 9
+          "media_pm25": 7.36,
+          "meses_validos": 10
         }
       ],
       "comparacion": {
-        "anio_anterior": 2024,
-        "anio_actual": 2025,
+        "anio_anterior": 2025,
+        "anio_actual": 2026,
         "estaciones": [
           {
             "estacion": "CEN-TRAF",
-            "anterior": 28.22,
-            "actual": 24.14
-          },
-          {
-            "estacion": "MED-ALTA",
-            "anterior": 23.19,
-            "actual": 19.58
-          },
-          {
-            "estacion": "ITA-CJUS",
-            "anterior": 22.34,
-            "actual": 18.66
-          },
-          {
-            "estacion": "MED-BEME",
-            "anterior": 21.12,
-            "actual": 18.54
-          },
-          {
-            "estacion": "MED-PROV",
-            "anterior": 17.52,
-            "actual": 17.07
+            "anterior": 24.14,
+            "actual": 24.98
           },
           {
             "estacion": "MED-FISC",
-            "anterior": 19.92,
-            "actual": 16.97
+            "anterior": 16.97,
+            "actual": 21.01
+          },
+          {
+            "estacion": "EST-TABL",
+            "anterior": 18.4,
+            "actual": 20.03
+          },
+          {
+            "estacion": "ITA-CJUS",
+            "anterior": 18.66,
+            "actual": 19.57
+          },
+          {
+            "estacion": "MED-ALTA",
+            "anterior": 19.58,
+            "actual": 19.02
+          },
+          {
+            "estacion": "MED-BEME",
+            "anterior": 18.54,
+            "actual": 18.89
           },
           {
             "estacion": "ITA-CONC",
-            "anterior": 15.85,
-            "actual": 16.75
+            "anterior": 16.75,
+            "actual": 17.37
           },
           {
             "estacion": "MED-ARAN",
-            "anterior": 19.1,
-            "actual": 16.56
-          },
-          {
-            "estacion": "MED-PBLQ",
-            "anterior": 17.12,
-            "actual": 15.61
-          },
-          {
-            "estacion": "MED-SCRI",
-            "anterior": 16.16,
-            "actual": 14.72
+            "anterior": 16.56,
+            "actual": 16.64
           },
           {
             "estacion": "CAL-JOAR",
-            "anterior": 18.65,
-            "actual": 14.67
+            "anterior": 14.67,
+            "actual": 16.23
           },
           {
-            "estacion": "MED-VILL",
-            "anterior": 16.71,
-            "actual": 14.25
-          },
-          {
-            "estacion": "MED-TESO",
-            "anterior": 16.75,
-            "actual": 13.97
+            "estacion": "MED-PROV",
+            "anterior": 17.07,
+            "actual": 15.11
           },
           {
             "estacion": "EST-HOSP",
-            "anterior": 19.69,
-            "actual": 13.96
+            "anterior": 13.96,
+            "actual": 14.56
+          },
+          {
+            "estacion": "MED-SCRI",
+            "anterior": 14.72,
+            "actual": 14.56
+          },
+          {
+            "estacion": "MED-PBLQ",
+            "anterior": 15.61,
+            "actual": 14.52
+          },
+          {
+            "estacion": "MED-TESO",
+            "anterior": 13.97,
+            "actual": 14.48
+          },
+          {
+            "estacion": "MED-VILL",
+            "anterior": 14.25,
+            "actual": 14.47
           },
           {
             "estacion": "SAB-RAME",
-            "anterior": 18.0,
-            "actual": 13.89
+            "anterior": 13.89,
+            "actual": 14.17
           },
           {
             "estacion": "ENV-HOSP",
-            "anterior": 16.17,
-            "actual": 13.71
-          },
-          {
-            "estacion": "GIR-EPM",
-            "anterior": 16.19,
-            "actual": 13.15
+            "anterior": 13.71,
+            "actual": 13.4
           },
           {
             "estacion": "BEL-FEVE",
-            "anterior": 15.64,
-            "actual": 12.59
+            "anterior": 12.59,
+            "actual": 12.78
           },
           {
-            "estacion": "BAR-TORR",
-            "anterior": 14.06,
-            "actual": 11.68
+            "estacion": "GIR-EPM",
+            "anterior": 13.15,
+            "actual": 12.25
           },
           {
             "estacion": "COP-CVID",
-            "anterior": 14.83,
-            "actual": 11.55
+            "anterior": 11.55,
+            "actual": 11.92
+          },
+          {
+            "estacion": "BAR-TORR",
+            "anterior": 11.68,
+            "actual": 11.62
+          },
+          {
+            "estacion": "MED-CES",
+            "anterior": 10.79,
+            "actual": 10.98
           },
           {
             "estacion": "MED-SELE",
-            "anterior": 11.25,
-            "actual": 7.91
+            "anterior": 7.91,
+            "actual": 7.36
           }
         ]
       },
@@ -831,7 +841,8 @@
           "2022": 27.09,
           "2023": 23.48,
           "2024": 28.22,
-          "2025": 24.14
+          "2025": 24.14,
+          "2026": 24.98
         },
         "ITA-CJUS": {
           "2020": 23.22,
@@ -839,7 +850,8 @@
           "2022": 24.05,
           "2023": 19.03,
           "2024": 22.34,
-          "2025": 18.66
+          "2025": 18.66,
+          "2026": 19.57
         },
         "MED-FISC": {
           "2020": 22.52,
@@ -847,7 +859,8 @@
           "2022": 22.12,
           "2023": 20.18,
           "2024": 19.92,
-          "2025": 16.97
+          "2025": 16.97,
+          "2026": 21.01
         },
         "MED-ARAN": {
           "2020": 20.37,
@@ -855,7 +868,8 @@
           "2022": 19.6,
           "2023": 17.65,
           "2024": 19.1,
-          "2025": 16.56
+          "2025": 16.56,
+          "2026": 16.64
         },
         "CAL-LASA": {
           "2020": 20.36,
@@ -867,7 +881,8 @@
           "2022": 19.72,
           "2023": 19.63,
           "2024": 23.19,
-          "2025": 19.58
+          "2025": 19.58,
+          "2026": 19.02
         },
         "GIR-SOSN": {
           "2020": 20.1
@@ -878,7 +893,8 @@
           "2022": 16.08,
           "2023": 18.38,
           "2024": 15.85,
-          "2025": 16.75
+          "2025": 16.75,
+          "2026": 17.37
         },
         "CAL-JOAR": {
           "2020": 19.98,
@@ -886,7 +902,8 @@
           "2022": 16.46,
           "2023": 17.12,
           "2024": 18.65,
-          "2025": 14.67
+          "2025": 14.67,
+          "2026": 16.23
         },
         "MED-BEME": {
           "2020": 19.7,
@@ -894,7 +911,8 @@
           "2022": 20.56,
           "2023": 19.45,
           "2024": 21.12,
-          "2025": 18.54
+          "2025": 18.54,
+          "2026": 18.89
         },
         "MED-VILL": {
           "2020": 18.71,
@@ -902,7 +920,8 @@
           "2022": 17.76,
           "2023": 16.17,
           "2024": 16.71,
-          "2025": 14.25
+          "2025": 14.25,
+          "2026": 14.47
         },
         "MED-LAYE": {
           "2020": 18.63,
@@ -916,7 +935,8 @@
           "2022": 17.48,
           "2023": 18.13,
           "2024": 18.0,
-          "2025": 13.89
+          "2025": 13.89,
+          "2026": 14.17
         },
         "EST-HOSP": {
           "2020": 17.59,
@@ -924,7 +944,8 @@
           "2022": 15.86,
           "2023": 19.13,
           "2024": 19.69,
-          "2025": 13.96
+          "2025": 13.96,
+          "2026": 14.56
         },
         "MED-TESO": {
           "2020": 17.03,
@@ -932,7 +953,8 @@
           "2022": 15.87,
           "2023": 17.09,
           "2024": 16.75,
-          "2025": 13.97
+          "2025": 13.97,
+          "2026": 14.48
         },
         "ENV-HOSP": {
           "2020": 16.98,
@@ -940,7 +962,8 @@
           "2022": 15.37,
           "2023": 15.13,
           "2024": 16.17,
-          "2025": 13.71
+          "2025": 13.71,
+          "2026": 13.4
         },
         "MED-SCRI": {
           "2020": 16.44,
@@ -948,7 +971,8 @@
           "2022": 15.99,
           "2023": 16.86,
           "2024": 16.16,
-          "2025": 14.72
+          "2025": 14.72,
+          "2026": 14.56
         },
         "BEL-FEVE": {
           "2020": 15.52,
@@ -956,7 +980,8 @@
           "2022": 14.12,
           "2023": 15.6,
           "2024": 15.64,
-          "2025": 12.59
+          "2025": 12.59,
+          "2026": 12.78
         },
         "COP-CVID": {
           "2020": 15.08,
@@ -964,7 +989,8 @@
           "2022": 13.62,
           "2023": 14.69,
           "2024": 14.83,
-          "2025": 11.55
+          "2025": 11.55,
+          "2026": 11.92
         },
         "BAR-TORR": {
           "2020": 14.62,
@@ -972,7 +998,8 @@
           "2022": 10.71,
           "2023": 12.63,
           "2024": 14.06,
-          "2025": 11.68
+          "2025": 11.68,
+          "2026": 11.62
         },
         "MED-SELE": {
           "2020": 11.04,
@@ -980,29 +1007,35 @@
           "2022": 8.65,
           "2023": 10.48,
           "2024": 11.25,
-          "2025": 7.91
+          "2025": 7.91,
+          "2026": 7.36
         },
         "GIR-EPM": {
           "2021": 14.49,
           "2022": 12.63,
           "2023": 13.68,
           "2024": 16.19,
-          "2025": 13.15
+          "2025": 13.15,
+          "2026": 12.25
         },
         "MED-PBLQ": {
           "2023": 16.16,
           "2024": 17.12,
-          "2025": 15.61
+          "2025": 15.61,
+          "2026": 14.52
         },
         "MED-PROV": {
           "2024": 17.52,
-          "2025": 17.07
+          "2025": 17.07,
+          "2026": 15.11
         },
         "EST-TABL": {
-          "2025": 18.4
+          "2025": 18.4,
+          "2026": 20.03
         },
         "MED-CES": {
-          "2025": 10.79
+          "2025": 10.79,
+          "2026": 10.98
         }
       },
       "promedio_estaciones": {
@@ -1011,7 +1044,8 @@
         "2022": 17.49,
         "2023": 16.96,
         "2024": 18.02,
-        "2025": 15.18
+        "2025": 15.18,
+        "2026": 15.47
       },
       "anios_completos": [
         2020,
@@ -1019,7 +1053,8 @@
         2022,
         2023,
         2024,
-        2025
+        2025,
+        2026
       ],
       "meses_publicados": {
         "2019": 8,
@@ -2909,7 +2944,7 @@
       "nombre": "Datos validados de calidad del aire",
       "entidad": "SIATA - Valle de Aburrá",
       "variable": "PM2.5",
-      "serie": "2020-2025 (años completos)"
+      "serie": "2020-2026 (años completos)"
     },
     "dane_eevv": {
       "nombre": "Estadísticas Vitales (defunciones no fetales)",

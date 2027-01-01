@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-31 16:27",
+ "generado_utc": "2027-01-01 15:41",
  "archivos": [
   {
    "archivo": "indicadores_por_territorio.csv",
@@ -19,7 +19,7 @@
   {
    "archivo": "pm25_por_estacion.csv",
    "descripcion": "PM2.5 media anual por estación SIATA (años completos). No es por comuna.",
-   "filas": 130
+   "filas": 153
   },
   {
    "archivo": "indice_priorizacion.csv",
